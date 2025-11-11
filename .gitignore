@@ -1,0 +1,27 @@
+# OS / misc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Eclipse / plugin caches
+.p2/
+.metadata/
+.settings/
+
+# IDEs
+.vscode/
+.idea/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Java
+target/
+*.class
+
+# Archives and secrets
+*.zip
+.env
+*.log
